@@ -24,3 +24,19 @@ Then it **elaborates** `thirtyOneDayMonth_tb` entity.
 Finally, the workflow **runs** the simulation. If successful then it will quietly exit with a `0` code.
 If any of the `assert` statements fail then GHDL will cease the simulation and exit with non-zero code; this will also cause the workflow to fail.
 Assert statements of other severity levels will be reported, but not fail the workflow.
+
+## TRUTH TABLE
+| Month     | A | B | C | D | Y |
+|-----------|---|---|---|---|---|
+| January   | 0 | 0 | 0 | 1 | 1 |
+| Febuary   | 0 | 0 | 1 | 0 | 0 |
+| March     | 0 | 0 | 1 | 1 | 1 |
+| April     | 0 | 1 | 0 | 0 | 0 |
+| May       | 0 | 1 | 0 | 1 | 1 |
+| June      | 0 | 1 | 1 | 0 | 0 |
+| July      | 0 | 1 | 1 | 1 | 1 |
+| August    | 1 | 0 | 0 | 0 | 1 |
+| September | 1 | 0 | 0 | 1 | 0 |
+| October   | 1 | 0 | 1 | 0 | 1 |
+| November  | 1 | 0 | 1 | 1 | 0 |
+| December  | 1 | 1 | 0 | 0 | 1 |
