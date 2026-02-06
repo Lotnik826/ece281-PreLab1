@@ -24,7 +24,7 @@ Insert your truth table here
 ### Boolean Equation
 
 $$
-Y = ?
+Y = A (XOR) D
 $$
 
 ### Digital Simulations
